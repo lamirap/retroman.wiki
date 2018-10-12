@@ -29,10 +29,10 @@ Type of the retro
 ## uid
 Author user id
 
-# /user-posts/**retroid**/**user-id**/**postid**
+# /user-posts/**retroid**/**userid**/**postid**
 ## post
 
-# /user-retros/**user-id**/**retrokey**
+# /user-retros/**userid**/**retrokey**
 ## retro
 
 # /user/**userid**
