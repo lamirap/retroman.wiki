@@ -35,7 +35,7 @@ Author user id
 # /user-retros/**userid**/**retrokey**
 ## retro
 
-# /user/**userid**
+# /users/**userid**
 ## email
 ## profile_picture
 ## isAnonymous
