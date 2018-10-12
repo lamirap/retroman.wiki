@@ -10,7 +10,7 @@ Type of Retro
 ## uid
 Unique id for the retro
 
-# /posts/**retroid**/**postid**
+# /posts/**retroid**/**postkey**
 ## author
 Name of the author
 ## authorPic
@@ -27,3 +27,19 @@ Starred by used with userid
 ## type
 Type of the retro
 ## uid
+Author user id
+
+# /user-posts/**retroid**/**user-id**/**postid**
+## post
+
+# /user-retros/**user-id**/**retrokey**
+## retro
+
+# /user/**userid**
+## email
+## profile_picture
+## isAnonymous
+## userid
+## username
+
+
